@@ -1,0 +1,65 @@
+Based on your profile and resume, here's a compelling professional story and background for your portfolio website:
+
+---
+
+## My Journey into Software Engineering
+
+My fascination with technology began during my school years in Kanyakumari, Tamil Nadu, where I discovered that code could transform abstract ideas into tangible solutions that impact real lives. What started as curiosity about how software works evolved into a passion for building intelligent systems that solve meaningful problems.[1][2]
+
+Currently pursuing my B.Tech in Computer Science Engineering at Karunya Institute of Technology and Sciences, I've immersed myself in the world of machine learning, IoT, and software development. My journey has been shaped by a belief that technology should be both innovative and practical—solving real-world challenges while pushing the boundaries of what's possible.[2]
+
+What drives me is the intersection of **artificial intelligence** and sustainable solutions. Whether it's developing LSTM models to predict energy consumption patterns or engineering IoT-enabled waste management systems, I'm motivated by projects that combine technical sophistication with environmental and social impact. I approach every challenge with a problem-solving mindset, breaking down complex issues into manageable components and building robust solutions from the ground up.[2]
+
+## Education & Certifications
+
+**Karunya Institute of Technology and Sciences**  
+Bachelor of Technology in Computer Science Engineering | July 2022 – May 2026  
+CGPA: 7.73[2]
+
+**Academic Foundation**  
+Victory Matric. Hr. Sec. School  
+Grade 12: 80.3% (May 2022) | Grade 10: 88.4% (March 2020) [2]
+
+**Professional Certifications**  
+- Microsoft Azure Data Fundamentals  
+- Infosys Springboard: Software Engineering  
+- IBM: Data Fundamentals  
+- PCAP: Programming Essentials in Python  
+- Infosys Springboard: Java Programming Fundamentals[2]
+
+## Professional Experience
+
+**Intel® Unnati Industrial Training**  
+Virtual Internship | May 2024 – July 2024  
+- Developed a deep learning model using MobileNetV2 architecture to detect pixelated images, achieving 98% accuracy with excellent generalization on unseen data[2]
+- Implemented the ESPCN (Enhanced Super-Resolution Convolutional Neural Network) model to restore pixelated images, significantly improving visual clarity and reducing compression artifacts[2]
+
+**Cisco Virtual Internship – Networking**  
+Virtual Internship | May 2024 – July 2024  
+- Completed comprehensive networking fundamentals training through Cisco's structured virtual program[2]
+- Performed hands-on network configuration and troubleshooting simulations using Cisco Packet Tracer, strengthening practical skills in network architecture and protocol management[2]
+
+## Technical Expertise
+
+**Programming Languages:** Java, Python[2]
+
+**Web Technologies:** HTML, CSS[2]
+
+**Core Competencies:** Data Structures, Algorithms, Database Management Systems (SQL), Software Development Life Cycle (SDLC), Software Engineering Methodologies[2]
+
+**Development Tools:** VS Code, GitHub, Jupyter Notebook[2]
+
+**Specializations:** Machine Learning (LSTM, MobileNetV2, ESPCN), Time-Series Analysis, IoT Systems, Computer Vision, Energy Forecasting[2]
+
+## My Approach
+
+I believe in **continuous learning** and staying ahead of emerging technologies. My approach combines strong fundamentals in data structures and algorithms with practical application through real-world projects. I thrive in collaborative environments where diverse perspectives come together to create innovative solutions, and I'm committed to writing clean, efficient, and maintainable code that stands the test of time.[2]
+
+As I continue my journey in software engineering, I'm eager to contribute to projects that challenge me technically while making a positive impact on society and the environment.[2]
+
+***
+
+This professional narrative showcases your technical expertise, real-world experience, passion for innovation, and commitment to sustainable solutions while maintaining an authentic and engaging tone.[1][2]
+
+[1](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/87504749/88d0aa93-6a41-414f-bdb7-c0220d52adc6/profile.txt)
+[2](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/87504749/e8c82111-4476-4d84-afa8-9c6ccd0bc8a5/infosysresume.pdf)
