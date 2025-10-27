@@ -1,0 +1,44 @@
+docker
+
+cd MY_Portfolio_Website
+docker build -t portfolio-website:v1 .
+docker images
+docker run -d -p 8080:80 --name portfolio-test portfolio-website:v1
+docker stats portfolio-test
+
+# Stop the container (graceful shutdown)
+docker stop portfolio-test
+
+# Remove the container
+docker rm portfolio-test
+# Stop and remove in one command
+docker rm -f portfolio-test
+docker ps -a
+# Should not show portfolio-test anymore
+
+# 1. Build image
+docker build -t portfolio-website:v1 .
+
+# 2. Verify build
+docker images | grep portfolio-website
+
+# 3. Run container
+docker run -d -p 8080:80 --name portfolio-test portfolio-website:v1
+
+# 4. Check it's running
+docker ps
+
+# 5. View logs
+docker logs portfolio-test
+
+# 6. Open browser and test
+# Go to: http://localhost:8080
+
+# 7. When done, stop and remove
+docker stop portfolio-test
+docker rm portfolio-test
+
+# 8. Verify cleanup
+docker ps -a
+
+
